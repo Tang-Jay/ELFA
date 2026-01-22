@@ -1,0 +1,30 @@
+# R
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+*.Rproj
+*.Rproj.user
+
+# Output files
+*.eps
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Data files (uncomment if you don't want to track data)
+# *.csv
+# *.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*~
+
+# PowerPoint (if you don't want to track)
+# *.pptx
